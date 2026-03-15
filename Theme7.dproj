@@ -1,0 +1,1787 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{9F70D3F6-E10E-4684-9061-1EF9D8861B19}</ProjectGuid>
+        <MainSource>Theme7.dpr</MainSource>
+        <MainForm>MainForm</MainForm>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <TargetedPlatforms>3</TargetedPlatforms>
+        <AppType>Application</AppType>
+        <FrameworkType>VCL</FrameworkType>
+        <ProjectVersion>20.3</ProjectVersion>
+        <Platform Condition="'$(Platform)'==''">Win64</Platform>
+        <ProjectName Condition="'$(ProjectName)'==''">Theme7</ProjectName>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win64)'!=''">
+        <Cfg_1_Win64>true</Cfg_1_Win64>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win32)'!=''">
+        <Cfg_2_Win32>true</Cfg_2_Win32>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win64)'!=''">
+        <Cfg_2_Win64>true</Cfg_2_Win64>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_K>false</DCC_K>
+        <DCC_F>false</DCC_F>
+        <DCC_N>false</DCC_N>
+        <SanitizedProjectName>Theme7</SanitizedProjectName>
+        <DCC_S>false</DCC_S>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <DCC_UnitSearchPath>C:\GitHub\Theme7_Clean;C:\GitHub\Theme7_Clean\IgorComponents;C:\GitHub\Theme7_Clean\IgorComponents\MSMtreecomponent;C:\GitHub\Theme7_Clean\Independent;C:\GitHub\Theme7_Clean\IO2021;C:\GitHub\Theme7_Clean\MHS;C:\GitHub\Theme7_Clean\rf;C:\GitHub\Theme7_Clean\Search;C:\GitHub\Theme7_Clean\u7dir;C:\GitHub\Theme7_Clean\vvt;C:\GitHub\Theme7_Clean\dcu;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_E>false</DCC_E>
+        <DCC_Namespace>Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;System;Xml;Data;Datasnap;Web;Soap;Winapi;VCLTee;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=;CFBundleName=</VerInfo_Keys>
+        <DCC_ImageBase>00400000</DCC_ImageBase>
+        <DCC_ExeOutput>C:\GitHub\Theme7_Clean\exe\</DCC_ExeOutput>
+        <DCC_DcuOutput>C:\GitHub\Theme7_Clean\dcu</DCC_DcuOutput>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <DCC_Namespace>System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <BT_BuildType>Debug</BT_BuildType>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=;ProgramID=com.embarcadero.$(MSBuildProjectName)</VerInfo_Keys>
+        <DCC_UsePackage>vclimg;vcl;rtl;xmlrtl;vclwinx;vclx;dbrtl;IndySystem;vcldb;FireDAC;FireDACCommon;FireDACCommonDriver;FireDACSQLiteDriver;FireDACVCL;vclactnband;VclSmp;Tee;$(DCC_UsePackage)</DCC_UsePackage>
+        <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.embarcadero.$(MSBuildProjectName);ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <BT_BuildType>Debug</BT_BuildType>
+        <DCC_Namespace>System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;$(DCC_Namespace)</DCC_Namespace>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <DCC_UsePackage>vclimg;vcl;rtl;xmlrtl;vclwinx;vclx;dbrtl;IndySystem;vcldb;FireDAC;FireDACCommon;FireDACCommonDriver;FireDACSQLiteDriver;FireDACVCL;vclactnband;VclSmp;Tee;IgorControls;$(DCC_UsePackage)</DCC_UsePackage>
+        <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_DebugInformation>0</DCC_DebugInformation>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=;ProgramID=com.embarcadero.$(MSBuildProjectName)</VerInfo_Keys>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <AppDPIAwarenessMode>PerMonitor</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win64)'!=''">
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.embarcadero.$(MSBuildProjectName);ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <AppDPIAwarenessMode>PerMonitor</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_Optimize>false</DCC_Optimize>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win32)'!=''">
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=;ProgramID=com.embarcadero.$(MSBuildProjectName)</VerInfo_Keys>
+        <AppDPIAwarenessMode>PerMonitor</AppDPIAwarenessMode>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win64)'!=''">
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Keys>CompanyName=;FileDescription=$(MSBuildProjectName);FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.embarcadero.$(MSBuildProjectName);ProductName=$(MSBuildProjectName);ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <AppDPIAwarenessMode>PerMonitor</AppDPIAwarenessMode>
+        <MainForm>MainForm</MainForm>
+        <DCC_Define>NO_TMS;NO_TEEPRO;NO_LMD;$(DCC_Define)</DCC_Define>
+        <DCC_UnitSearchPath>C:\GitHub\Theme7_Clean\IgorComponents;C:\GitHub\Theme7_Clean\IgorComponents\MSMtreecomponent;C:\GitHub\Theme7_Clean\Independent;C:\GitHub\Theme7_Clean\IO2021;C:\GitHub\Theme7_Clean\MHS;C:\GitHub\Theme7_Clean\rf;C:\GitHub\Theme7_Clean\Search;C:\GitHub\Theme7_Clean\u7dir;C:\GitHub\Theme7_Clean\vvt;C:\GitHub\Theme7_Clean;C:\GitHub\Theme7_Clean\dcu</DCC_UnitSearchPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="ubase.pas"/>
+        <DCCReference Include="uimport.pas"/>
+        <DCCReference Include="uergin.pas"/>
+        <DCCReference Include="MHS\udexclud.pas"/>
+        <DCCReference Include="Independent\udpdirec.pas"/>
+        <DCCReference Include="Independent\udlinkli.pas"/>
+        <DCCReference Include="Independent\udinbuf.pas"/>
+        <DCCReference Include="usernew.pas"/>
+        <DCCReference Include="udstatis.pas"/>
+        <DCCReference Include="Independent\usortprocs.pas"/>
+        <DCCReference Include="UDPATOUT.pas"/>
+        <DCCReference Include="Independent\udmictoo.pas"/>
+        <DCCReference Include="Independent\udsmall.pas"/>
+        <DCCReference Include="udintout.pas"/>
+        <DCCReference Include="udstrlis.pas"/>
+        <DCCReference Include="udintdir.pas">
+            <Form>fintdir</Form>
+        </DCCReference>
+        <DCCReference Include="ucountnew.pas"/>
+        <DCCReference Include="utspstats.pas"/>
+        <DCCReference Include="uexport.pas"/>
+        <DCCReference Include="ucnf.pas"/>
+        <DCCReference Include="ugroups.pas">
+            <Form>fgroups</Form>
+        </DCCReference>
+        <DCCReference Include="udallcom.pas"/>
+        <DCCReference Include="uddura.pas"/>
+        <DCCReference Include="udxgroup.pas"/>
+        <DCCReference Include="upatfunctions.pas"/>
+        <DCCReference Include="urawdataprocs.pas"/>
+        <DCCReference Include="OKCANCL1.pas">
+            <Form>OKBottomDlg</Form>
+        </DCCReference>
+        <DCCReference Include="ufnamelistquery.pas">
+            <Form>fnamelistquery</Form>
+        </DCCReference>
+        <DCCReference Include="userfreq.pas"/>
+        <DCCReference Include="ufshowstrings.pas">
+            <Form>fshowstrings</Form>
+        </DCCReference>
+        <DCCReference Include="uquantfilter.pas">
+            <Form>fquantfilter</Form>
+        </DCCReference>
+        <DCCReference Include="usetfunctions.pas"/>
+        <DCCReference Include="uThScreen.pas"/>
+        <DCCReference Include="Uodf2Larr.pas"/>
+        <DCCReference Include="uPQ.pas">
+            <Form>fpq</Form>
+        </DCCReference>
+        <DCCReference Include="usplash1.pas">
+            <Form>fsplash1</Form>
+        </DCCReference>
+        <DCCReference Include="ustates.pas"/>
+        <DCCReference Include="uindepvars.pas"/>
+        <DCCReference Include="usearchparamrec.pas"/>
+        <DCCReference Include="ufrabsinttabs.pas">
+            <Form>frabsinttabs</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufileroutines.pas"/>
+        <DCCReference Include="umychartform1.pas">
+            <Form>MyChartForm1</Form>
+        </DCCReference>
+        <DCCReference Include="ucrosstab.pas">
+            <Form>fcrosstab</Form>
+        </DCCReference>
+        <DCCReference Include="utimeoverlaps.pas"/>
+        <DCCReference Include="uprogress.pas"/>
+        <DCCReference Include="upatsinsampleschart.pas">
+            <Form>fpatsinsampleschart</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uaddproperties.pas"/>
+        <DCCReference Include="urdtdynarr.pas"/>
+        <DCCReference Include="uchecklist.pas">
+            <Form>fchecklist</Form>
+        </DCCReference>
+        <DCCReference Include="ujoindatanames.pas"/>
+        <DCCReference Include="uindepvarstable.pas">
+            <Form>findepvarstable</Form>
+        </DCCReference>
+        <DCCReference Include="ustringgrid.pas"/>
+        <DCCReference Include="upromeminifile.pas">
+            <Form>fpromeminifile</Form>
+        </DCCReference>
+        <DCCReference Include="umodifiedtime.pas">
+            <Form>fmodifiedtime</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\utablestats.pas"/>
+        <DCCReference Include="upointtools.pas"/>
+        <DCCReference Include="unodeaspects.pas">
+            <Form>fNodeAspectDlg</Form>
+        </DCCReference>
+        <DCCReference Include="ufrsg_saveas.pas">
+            <Form>frsg_saveas</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ushapes.pas"/>
+        <DCCReference Include="urowcoltableclass.pas"/>
+        <DCCReference Include="udbgridtools.pas"/>
+        <DCCReference Include="uetcounts.pas"/>
+        <DCCReference Include="uitemremovereplace.pas">
+            <Form>fcatremovereplace</Form>
+        </DCCReference>
+        <DCCReference Include="ufrnetwork.pas">
+            <Form>frnetwork</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufrtdbrdt.pas">
+            <Form>frtdbrdt</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="upatout.pas"/>
+        <DCCReference Include="uthegrid.pas"/>
+        <DCCReference Include="Independent\ufmemory.pas">
+            <Form>fmemory</Form>
+        </DCCReference>
+        <DCCReference Include="ufselectloops.pas">
+            <Form>fselectloops</Form>
+        </DCCReference>
+        <DCCReference Include="upathcrosstab.pas"/>
+        <DCCReference Include="uvideotools.pas"/>
+        <DCCReference Include="uvideodialog.pas">
+            <Form>fVideoDialog</Form>
+        </DCCReference>
+        <DCCReference Include="ufrpaths.pas">
+            <Form>frpaths</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="urdtlarrtools.pas"/>
+        <DCCReference Include="ucistats.pas"/>
+        <DCCReference Include="ufastaplot.pas">
+            <Form>ffastaplot</Form>
+        </DCCReference>
+        <DCCReference Include="usegments.pas"/>
+        <DCCReference Include="ufindependvardialog.pas">
+            <Form>findependvardialog</Form>
+        </DCCReference>
+        <DCCReference Include="urawdatasummary.pas">
+            <Form>frawdatasummary</Form>
+        </DCCReference>
+        <DCCReference Include="ugenalgo1.pas"/>
+        <DCCReference Include="udistri.pas"/>
+        <DCCReference Include="Independent\udyntools.pas"/>
+        <DCCReference Include="uburstdetector.pas">
+            <Form>fburstdetector</Form>
+        </DCCReference>
+        <DCCReference Include="ugetbursts.pas"/>
+        <DCCReference Include="ustattools.pas"/>
+        <DCCReference Include="Independent\udynsertools.pas"/>
+        <DCCReference Include="urandomizationtype.pas">
+            <Form>frandomizationtype</Form>
+        </DCCReference>
+        <DCCReference Include="ufworkchart.pas">
+            <Form>fworkchart</Form>
+        </DCCReference>
+        <DCCReference Include="ufpatstofile.pas">
+            <Form>fpatstofile</Form>
+        </DCCReference>
+        <DCCReference Include="uetdatasetcounts.pas"/>
+        <DCCReference Include="uintstats.pas"/>
+        <DCCReference Include="Independent\umathlog.pas"/>
+        <DCCReference Include="Independent\udiotool.pas"/>
+        <DCCReference Include="rf\uroot.pas"/>
+        <DCCReference Include="ufrnewpaths.pas">
+            <Form>frnewpaths</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="umpptsp.pas"/>
+        <DCCReference Include="Search\utci.pas"/>
+        <DCCReference Include="utreetemplates.pas"/>
+        <DCCReference Include="uextensionsets.pas"/>
+        <DCCReference Include="usetoperations.pas"/>
+        <DCCReference Include="usegmentclasses.pas"/>
+        <DCCReference Include="rf\umpmt.pas"/>
+        <DCCReference Include="Independent\UmictoolsNew.pas"/>
+        <DCCReference Include="udoubleseries.pas"/>
+        <DCCReference Include="uquickchart.pas">
+            <Form>fquickchart</Form>
+        </DCCReference>
+        <DCCReference Include="uquickpaint.pas">
+            <Form>fquickpaint</Form>
+        </DCCReference>
+        <DCCReference Include="udynpattools.pas"/>
+        <DCCReference Include="utemplateprobabilities.pas"/>
+        <DCCReference Include="ucitools.pas"/>
+        <DCCReference Include="utcycles.pas"/>
+        <DCCReference Include="urandomrealcharts.pas"/>
+        <DCCReference Include="uvarianttools.pas"/>
+        <DCCReference Include="usearchparatools.pas"/>
+        <DCCReference Include="ufrsql.pas">
+            <Form>frsql</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udyncounters.pas"/>
+        <DCCReference Include="ubasestats.pas"/>
+        <DCCReference Include="uDiaStringSelection.pas">
+            <Form>fdiastringselection</Form>
+        </DCCReference>
+        <DCCReference Include="ufgettimewindow.pas">
+            <Form>fgettimewindow</Form>
+        </DCCReference>
+        <DCCReference Include="ufile2doublearr.pas"/>
+        <DCCReference Include="ufsetscope.pas">
+            <Form>fsetscope</Form>
+        </DCCReference>
+        <DCCReference Include="ufprogressontoptoolwindow.pas">
+            <Form>fprogressontoptoolwindow</Form>
+        </DCCReference>
+        <DCCReference Include="urecordcounters.pas"/>
+        <DCCReference Include="ufinterrupt.pas">
+            <Form>finterrupt</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\udstring.pas"/>
+        <DCCReference Include="uforalltsps.pas"/>
+        <DCCReference Include="ufselectbytimepoints.pas">
+            <Form>fselectbytimepoints</Form>
+        </DCCReference>
+        <DCCReference Include="uintervalcharting.pas"/>
+        <DCCReference Include="uintervalselection.pas">
+            <Form>fintervalselection</Form>
+        </DCCReference>
+        <DCCReference Include="ufselectsortbyvars.pas">
+            <Form>fselectsortbyvars</Form>
+        </DCCReference>
+        <DCCReference Include="udiagramtools.pas"/>
+        <DCCReference Include="utrends.pas"/>
+        <DCCReference Include="udynstats.pas"/>
+        <DCCReference Include="urectstats.pas"/>
+        <DCCReference Include="ucluster.pas"/>
+        <DCCReference Include="ucliques.pas"/>
+        <DCCReference Include="Ufbasecharts.pas">
+            <Form>Fbasecharts</Form>
+        </DCCReference>
+        <DCCReference Include="ufindepsasexons.pas">
+            <Form>findepsasexons</Form>
+        </DCCReference>
+        <DCCReference Include="ucharttools.pas"/>
+        <DCCReference Include="usuggestsigndia.pas">
+            <Form>fsuggestsigndia</Form>
+        </DCCReference>
+        <DCCReference Include="uinstancesampleselection.pas">
+            <Form>finstancesampleselection</Form>
+        </DCCReference>
+        <DCCReference Include="utransitions.pas"/>
+        <DCCReference Include="ucodesnippets.pas"/>
+        <DCCReference Include="utestassociates.pas"/>
+        <DCCReference Include="upackettools.pas"/>
+        <DCCReference Include="udirectorytools.pas"/>
+        <DCCReference Include="uprojecttools.pas"/>
+        <DCCReference Include="uexcelread.pas">
+            <Form>fexcelread</Form>
+        </DCCReference>
+        <DCCReference Include="ustructuralfiltertools.pas"/>
+        <DCCReference Include="ufpackettypesetting.pas">
+            <Form>fpackettypesetting</Form>
+        </DCCReference>
+        <DCCReference Include="ufnewprogressform.pas">
+            <Form>fnewprogressform</Form>
+        </DCCReference>
+        <DCCReference Include="uselectiontools.pas"/>
+        <DCCReference Include="udatatrans.pas"/>
+        <DCCReference Include="ubugsGKJ.pas"/>
+        <DCCReference Include="uindextools.pas"/>
+        <DCCReference Include="udevnotes2008.pas"/>
+        <DCCReference Include="upaths.pas"/>
+        <DCCReference Include="udfsort.pas">
+            <Form>Fsortintbuf</Form>
+        </DCCReference>
+        <DCCReference Include="ubpselectiontools.pas"/>
+        <DCCReference Include="utransitionfreqstab.pas">
+            <Form>ftransitionfreqtab</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\unodser.pas"/>
+        <DCCReference Include="Independent\uvarioustools.pas"/>
+        <DCCReference Include="Independent\uxbintree.pas"/>
+        <DCCReference Include="Independent\utabletoolsmixed.pas"/>
+        <DCCReference Include="Independent\usertools.pas"/>
+        <DCCReference Include="Independent\uspecialcounters.pas"/>
+        <DCCReference Include="vvt\uvvttools.pas"/>
+        <DCCReference Include="vvt\uvvtimportexport.pas"/>
+        <DCCReference Include="utspstatstools.pas"/>
+        <DCCReference Include="uselbuftools.pas"/>
+        <DCCReference Include="ugeneralpatselector.pas">
+            <Form>fgeneralpatselector</Form>
+        </DCCReference>
+        <DCCReference Include="ufsorttools.pas"/>
+        <DCCReference Include="ufrnewmultiruns.pas">
+            <Form>frnewmultiruns</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uiotools.pas"/>
+        <DCCReference Include="MHS\umhstools.pas"/>
+        <DCCReference Include="MHS\udaddmhs.pas"/>
+        <DCCReference Include="upattools.pas"/>
+        <DCCReference Include="Independent\uintervals.pas"/>
+        <DCCReference Include="usearch.pas"/>
+        <DCCReference Include="Independent\utablegeneration.pas"/>
+        <DCCReference Include="Independent\usearchparameters.pas"/>
+        <DCCReference Include="Independent\ufileetcounts.pas"/>
+        <DCCReference Include="UDFILTER.pas">
+            <Form>ffilter</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\ucreatetables.pas"/>
+        <DCCReference Include="urdt.pas"/>
+        <DCCReference Include="vvt\uvvtopening.pas"/>
+        <DCCReference Include="vvt\uvvt2table.pas"/>
+        <DCCReference Include="uquickedit.pas">
+            <Form>fquickedit</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\udsort.pas"/>
+        <DCCReference Include="Independent\udynsort.pas"/>
+        <DCCReference Include="upattables.pas"/>
+        <DCCReference Include="ufradvsaveas.pas">
+            <Form>fradvsaveas</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="Independent\upacket2010.pas"/>
+        <DCCReference Include="Independent\ufiletools.pas"/>
+        <DCCReference Include="Independent\upacketfunctions.pas"/>
+        <DCCReference Include="ufrexongraph.pas">
+            <Form>frexongraph</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufcounttables.pas">
+            <Form>fcounttables</Form>
+        </DCCReference>
+        <DCCReference Include="ufnodeparam.pas">
+            <Form>fnodeparam</Form>
+        </DCCReference>
+        <DCCReference Include="urandchart.pas">
+            <Form>frandchart</Form>
+        </DCCReference>
+        <DCCReference Include="ufrranddistchecks.pas">
+            <Form>frranddistchecks</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ushowprogress.pas">
+            <Form>fshowprogress</Form>
+        </DCCReference>
+        <DCCReference Include="UTREErealtionsSelection.pas">
+            <Form>ftreerelationsselection</Form>
+        </DCCReference>
+        <DCCReference Include="udyntabletools.pas"/>
+        <DCCReference Include="ufsampleselection.pas">
+            <Form>fsampleselection</Form>
+        </DCCReference>
+        <DCCReference Include="ufrpattables.pas">
+            <Form>FrPatTables</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="unodeser2010.pas"/>
+        <DCCReference Include="Independent\ustats.pas"/>
+        <DCCReference Include="umultiplexing.pas"/>
+        <DCCReference Include="ubitmatrix.pas"/>
+        <DCCReference Include="uprocessing.pas"/>
+        <DCCReference Include="ureduceredundancy.pas"/>
+        <DCCReference Include="umarkertools.pas"/>
+        <DCCReference Include="ufrpaths2010.pas">
+            <Form>frpaths2010</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="main.pas">
+            <Form>MainForm</Form>
+        </DCCReference>
+        <DCCReference Include="uselecteventtype.pas">
+            <Form>fselecteventtype</Form>
+        </DCCReference>
+        <DCCReference Include="uSelFrameFramed.pas">
+            <Form>fselframeframed</Form>
+        </DCCReference>
+        <DCCReference Include="utframes.pas"/>
+        <DCCReference Include="uqualitativeselection.pas"/>
+        <DCCReference Include="ufselecttabletypes.pas">
+            <Form>fselecttabletypes</Form>
+        </DCCReference>
+        <DCCReference Include="ueventintervalselection.pas">
+            <Form>feventintervalselection</Form>
+        </DCCReference>
+        <DCCReference Include="upatterncolor.pas">
+            <Form>ufpatterncolor</Form>
+        </DCCReference>
+        <DCCReference Include="utzones.pas"/>
+        <DCCReference Include="uftzones.pas">
+            <Form>ftzones</Form>
+        </DCCReference>
+        <DCCReference Include="utturningpoint.pas"/>
+        <DCCReference Include="uftturningpoint.pas">
+            <Form>ftturningpoint</Form>
+        </DCCReference>
+        <DCCReference Include="ufrcounttables.pas">
+            <Form>frcounttables</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufrlistbox.pas">
+            <Form>frlistbox</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="unormdis.pas"/>
+        <DCCReference Include="Search\ufinder01.pas"/>
+        <DCCReference Include="uvisitcounts.pas"/>
+        <DCCReference Include="uteffector.pas">
+            <Form>fteffector</Form>
+        </DCCReference>
+        <DCCReference Include="ufretropreparams.pas">
+            <Form>fretropreparams</Form>
+        </DCCReference>
+        <DCCReference Include="utpowers.pas"/>
+        <DCCReference Include="uSelectString.pas">
+            <Form>fSelectString</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\utabletools.pas"/>
+        <DCCReference Include="ucharactercodesetc.pas"/>
+        <DCCReference Include="ustatisticalsampleselection.pas">
+            <Form>fstatisticalsamapleselection</Form>
+        </DCCReference>
+        <DCCReference Include="uboolean.pas"/>
+        <DCCReference Include="Independent\udynlists.pas"/>
+        <DCCReference Include="usymmtools.pas"/>
+        <DCCReference Include="ufassociatesel.pas">
+            <Form>fassociatesel</Form>
+        </DCCReference>
+        <DCCReference Include="uselectitems.pas">
+            <Form>fselectitems</Form>
+        </DCCReference>
+        <DCCReference Include="ufGetNewIntPair.pas">
+            <Form>fgetnewintpair</Form>
+        </DCCReference>
+        <DCCReference Include="umemorychecks.pas"/>
+        <DCCReference Include="ufmemorycheck.pas">
+            <Form>fmemorycheck</Form>
+        </DCCReference>
+        <DCCReference Include="ucitools2011.pas"/>
+        <DCCReference Include="uzzz2D.pas"/>
+        <DCCReference Include="usyntax.pas"/>
+        <DCCReference Include="Independent\ufsellist.pas">
+            <Form>fsellist</Form>
+        </DCCReference>
+        <DCCReference Include="ufrshowtable.pas">
+            <Form>frshowtable</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufrcomplexity.pas">
+            <Form>frcomplexity</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="ufrstartstop.pas">
+            <Form>frstartstop</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udabout.pas">
+            <Form>fAboutBox</Form>
+        </DCCReference>
+        <DCCReference Include="ufsetprojectminoccs.pas">
+            <Form>Fsetprojectminoccs</Form>
+        </DCCReference>
+        <DCCReference Include="ulinkCluster.pas"/>
+        <DCCReference Include="udynamiccharttools.pas"/>
+        <DCCReference Include="urandrealstats.pas"/>
+        <DCCReference Include="ufmergebaseandrandreal.pas">
+            <Form>fmergebaseandrandreal</Form>
+        </DCCReference>
+        <DCCReference Include="utableMergeAndConcatenate.pas"/>
+        <DCCReference Include="ufvvtwarningmessage.pas">
+            <Form>fvvtwarningmessage</Form>
+        </DCCReference>
+        <DCCReference Include="ufvvttxttranslate.pas">
+            <Form>fvvttxttranslate</Form>
+        </DCCReference>
+        <DCCReference Include="ufedittextfiles.pas">
+            <Form>fEdittextfiles</Form>
+        </DCCReference>
+        <DCCReference Include="ufAdaptVVTandDataFiles.pas">
+            <Form>fAdaptVVTandDataFiles</Form>
+        </DCCReference>
+        <DCCReference Include="ufindinpats.pas">
+            <Form>ffindinpats</Form>
+        </DCCReference>
+        <DCCReference Include="ufcolorgird.pas">
+            <Form>fcolorgrid</Form>
+        </DCCReference>
+        <DCCReference Include="ufsamplenamelist.pas">
+            <Form>fsamplenamelist</Form>
+        </DCCReference>
+        <DCCReference Include="uocctimes.pas"/>
+        <DCCReference Include="udynio.pas"/>
+        <DCCReference Include="ufshowoccsections.pas">
+            <Form>fshowoccsections</Form>
+        </DCCReference>
+        <DCCReference Include="ufcheckdatalimits.pas">
+            <Form>fcheckdatalimits</Form>
+        </DCCReference>
+        <DCCReference Include="udirtools.pas"/>
+        <DCCReference Include="uFileHistoryUnit.pas"/>
+        <DCCReference Include="ufcountpatparam.pas">
+            <Form>fcountpatparam</Form>
+        </DCCReference>
+        <DCCReference Include="ufcharttest.pas">
+            <Form>fcharttest</Form>
+        </DCCReference>
+        <DCCReference Include="udrawconnchart.pas"/>
+        <DCCReference Include="ustatictree.pas"/>
+        <DCCReference Include="umarkers2012.pas"/>
+        <DCCReference Include="ustaticdialog.pas">
+            <Form>fstaticdialog</Form>
+        </DCCReference>
+        <DCCReference Include="ufstatictreeformat.pas">
+            <Form>fstatictreeformat</Form>
+        </DCCReference>
+        <DCCReference Include="ufpredictionformat.pas">
+            <Form>fpredictionformat</Form>
+        </DCCReference>
+        <DCCReference Include="ufoccsformat.pas">
+            <Form>Foccsformat</Form>
+        </DCCReference>
+        <DCCReference Include="ufloopsformat.pas">
+            <Form>floopsformat</Form>
+        </DCCReference>
+        <DCCReference Include="ucurrentnode.pas"/>
+        <DCCReference Include="ufburstformat.pas">
+            <Form>fburstformat</Form>
+        </DCCReference>
+        <DCCReference Include="unextincosts.pas">
+            <Form>fnextincosts</Form>
+        </DCCReference>
+        <DCCReference Include="Udmusic.pas"/>
+        <DCCReference Include="ufmarkerformat.pas">
+            <Form>fmarkerformat</Form>
+        </DCCReference>
+        <DCCReference Include="ufselecteventtypes.pas">
+            <Form>fselecteventtypes</Form>
+        </DCCReference>
+        <DCCReference Include="umystatsandstrings.pas"/>
+        <DCCReference Include="uftmusic.pas">
+            <Form>fTmusic</Form>
+        </DCCReference>
+        <DCCReference Include="udognut.pas">
+            <Form>fdognut</Form>
+        </DCCReference>
+        <DCCReference Include="Umus2midi.pas"/>
+        <DCCReference Include="ufrfreqchart.pas">
+            <Form>frfreqchart</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="utodo.pas"/>
+        <DCCReference Include="ubinomcalc.pas">
+            <Form>fbinomcalc</Form>
+        </DCCReference>
+        <DCCReference Include="ESBPCSStatistics.pas"/>
+        <DCCReference Include="ufasta.pas"/>
+        <DCCReference Include="ufrawtdata.pas">
+            <Form>fshowrawdata</Form>
+        </DCCReference>
+        <DCCReference Include="ufkfile.pas">
+            <Form>fkfile</Form>
+        </DCCReference>
+        <DCCReference Include="mynavigator.pas"/>
+        <DCCReference Include="uffastparam.pas">
+            <Form>ffastaparam</Form>
+        </DCCReference>
+        <DCCReference Include="ufrstatechart.pas">
+            <Form>frstatechart</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uptroutines.pas"/>
+        <DCCReference Include="Independent\umpptools.pas"/>
+        <DCCReference Include="Independent\utypes.pas"/>
+        <DCCReference Include="udistandtest.pas"/>
+        <DCCReference Include="uintervals2.pas"/>
+        <DCCReference Include="usetseldefaults.pas">
+            <Form>fsetseldefaults</Form>
+        </DCCReference>
+        <DCCReference Include="ucharstringplot.pas"/>
+        <DCCReference Include="utsringtools.pas"/>
+        <DCCReference Include="utstringviewsettings.pas">
+            <Form>ftstringviewsettings</Form>
+        </DCCReference>
+        <DCCReference Include="utstringmenu.pas">
+            <Form>ftstringmenu</Form>
+        </DCCReference>
+        <DCCReference Include="parallelcore.pas"/>
+        <DCCReference Include="usearchproc.pas"/>
+        <DCCReference Include="usampleserio.pas"/>
+        <DCCReference Include="ueventtools.pas"/>
+        <DCCReference Include="ufrgridbook.pas">
+            <Form>frgridbook</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="Independent\ufrpointplot.pas"/>
+        <DCCReference Include="uiopattree.pas"/>
+        <DCCReference Include="udatamodule.pas">
+            <Form>dm</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="MHS\umhs.pas"/>
+        <DCCReference Include="utruth.pas"/>
+        <DCCReference Include="ufplayparam.pas">
+            <Form>fplayparam</Form>
+        </DCCReference>
+        <DCCReference Include="Independent\ubpfunctions.pas"/>
+        <DCCReference Include="Independent\urawdata.pas"/>
+        <DCCReference Include="Independent\umpmtfunctions.pas"/>
+        <DCCReference Include="uftuplecombo.pas">
+            <Form>ftuplecombo</Form>
+        </DCCReference>
+        <DCCReference Include="utuples.pas"/>
+        <DCCReference Include="uproject.pas"/>
+        <DCCReference Include="ufbintree22.pas">
+            <Form>fbintree22</Form>
+        </DCCReference>
+        <DCCReference Include="u7dir\u7fastarrays.pas"/>
+        <DCCReference Include="ufmusic2021.pas">
+            <Form>fMusic2021</Form>
+        </DCCReference>
+        <DCCReference Include="umattools.pas"/>
+        <DCCReference Include="IO2021\ufastinput2020.pas">
+            <Form>ffastinput2020</Form>
+        </DCCReference>
+        <DCCReference Include="ufselectclasses.pas">
+            <Form>fselectclasses</Form>
+        </DCCReference>
+        <DCCReference Include="u7dir\unew7tools.pas"/>
+        <DCCReference Include="urandom2010.pas"/>
+        <DCCReference Include="upara22.pas"/>
+        <DCCReference Include="uUsingforloop.pas"/>
+        <DCCReference Include="IO2021\ufastroutines2020.pas"/>
+        <DCCReference Include="rf\uobsperiods.pas"/>
+        <DCCReference Include="Independent\uobspertools.pas"/>
+        <DCCReference Include="u7dir\u7Yroutines.pas"/>
+        <DCCReference Include="u7dir\u7mpptools.pas"/>
+        <DCCReference Include="uIOalldata22.pas"/>
+        <DCCReference Include="u7dir\u7vars.pas"/>
+        <DCCReference Include="ubintest2011.pas"/>
+        <DCCReference Include="Independent\ustringlist.pas"/>
+        <DCCReference Include="Independent\udcommon.pas"/>
+        <DCCReference Include="udataiotools.pas"/>
+        <DCCReference Include="u7dir\u7paratools.pas"/>
+        <DCCReference Include="Independent\uvariables.pas"/>
+        <DCCReference Include="umppcharting.pas"/>
+        <DCCReference Include="umastmpsample.pas"/>
+        <DCCReference Include="u7dir\u7const.pas"/>
+        <DCCReference Include="utreetools.pas"/>
+        <DCCReference Include="IgorComponents\MSMtreecomponent\myTree.pas"/>
+        <DCCReference Include="unormparadetection.pas"/>
+        <DCCReference Include="uparasearch.pas"/>
+        <DCCReference Include="uoccchart.pas"/>
+        <DCCReference Include="ufrsetsearchparam.pas">
+            <Form>frsetsearchparam</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="Independent\uoptions.pas">
+            <Form>fOptions</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="IO2021\uio24.pas"/>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Source>
+                    <Source Name="MainSource">Theme7.dpr</Source>
+                </Source>
+                <Excluded_Packages/>
+            </Delphi.Personality>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">True</Platform>
+            </Platforms>
+            <Deployment Version="5">
+                <DeployFile LocalName="..\exe64\Theme7.exe" Configuration="Debug" Class="ProjectOutput"/>
+                <DeployFile LocalName="..\exe64\Theme7.exe" Configuration="Release" Class="ProjectOutput"/>
+                <DeployFile LocalName="OKCANCL1.PAS" Configuration="Debug" Class="ProjectFile"/>
+                <DeployFile LocalName="OKCANCL1.PAS" Configuration="Release" Class="ProjectFile"/>
+                <DeployFile LocalName="UDFILTER.PAS" Configuration="Debug" Class="ProjectFile"/>
+                <DeployFile LocalName="UDFILTER.PAS" Configuration="Release" Class="ProjectFile"/>
+                <DeployFile LocalName="UDPATOUT.PAS" Configuration="Debug" Class="ProjectFile"/>
+                <DeployFile LocalName="UDPATOUT.PAS" Configuration="Release" Class="ProjectFile"/>
+                <DeployFile LocalName="\Theme7.exe" Configuration="Debug" Class="ProjectOutput"/>
+                <DeployFile LocalName="exe64\Theme7.exe" Configuration="Debug" Class="ProjectOutput"/>
+                <DeployClass Name="AdditionalDebugSymbols">
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidFileProvider">
+                    <Platform Name="Android">
+                        <RemoteDir>res\xml</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\xml</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidLibnativeArmeabiFile">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\armeabi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidLibnativeArmeabiv7aFile">
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidLibnativeMipsFile">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\mips</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\mips</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidServiceOutput">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\arm64-v8a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidServiceOutput_Android32">
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashImageDef">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashImageDefV21">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-anydpi-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-anydpi-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashStyles">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashStylesV21">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashStylesV31">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashStylesV35">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values-v35</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values-v35</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_AdaptiveIcon">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-anydpi-v26</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-anydpi-v26</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_AdaptiveIconBackground">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_AdaptiveIconForeground">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_AdaptiveIconMonochrome">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_AdaptiveIconV33">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-anydpi-v33</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-anydpi-v33</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_Colors">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_ColorsDark">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values-night-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values-night-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_DefaultAppIcon">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon144">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon192">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xxxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xxxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon36">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-ldpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-ldpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon48">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-mdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-mdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon72">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-hdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-hdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon96">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_NotificationIcon24">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-mdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-mdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_NotificationIcon36">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-hdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-hdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_NotificationIcon48">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_NotificationIcon72">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_NotificationIcon96">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xxxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xxxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage426">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-small</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-small</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage470">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-normal</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-normal</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage640">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-large</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-large</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage960">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xlarge</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-xlarge</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_Strings">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_VectorizedNotificationIcon">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-anydpi-v24</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-anydpi-v24</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_VectorizedSplash">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_VectorizedSplashDark">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-night-anydpi-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-night-anydpi-v21</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_VectorizedSplashV31">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-anydpi-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-anydpi-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_VectorizedSplashV31Dark">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-night-anydpi-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>res\drawable-night-anydpi-v31</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DebugSymbols">
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyFramework">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.framework</Extensions>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.framework</Extensions>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.framework</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyModule">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.dll;.bpl</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Required="true" Name="DependencyPackage">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.bpl</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="File">
+                    <Platform Name="Android">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\Resources\StartUp\</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\Resources\StartUp\</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\Resources\StartUp\</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectAndroidManifest">
+                    <Platform Name="Android">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXDebug">
+                    <Platform Name="OSX64">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXEntitlements">
+                    <Platform Name="OSX32">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXInfoPList">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXResource">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\Resources</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\Resources</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\Resources</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Required="true" Name="ProjectOutput">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\arm64-v8a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Linux64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSXARM64">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOutput_Android32">
+                    <Platform Name="Android64">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectUWPManifest">
+                    <Platform Name="Win32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64x">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSDeviceDebug">
+                    <Platform Name="iOSDevice32">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSEntitlements">
+                    <Platform Name="iOSDevice32">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSInfoPList">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSLaunchScreen">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen</RemoteDir>
+                        <Operation>64</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen</RemoteDir>
+                        <Operation>64</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSResource">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="UWP_DelphiLogo150">
+                    <Platform Name="Win32">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="UWP_DelphiLogo44">
+                    <Platform Name="Win32">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iOS_AppStore1024">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_AppIcon152">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_AppIcon167">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch2x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_LaunchDark2x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Notification40">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Setting58">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_SpotLight80">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_AppIcon120">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_AppIcon180">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch2x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch3x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_LaunchDark2x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_LaunchDark3x">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\LaunchScreenImage.imageset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Notification40">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Notification60">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Setting58">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Setting87">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Spotlight120">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Spotlight80">
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimARM64">
+                        <RemoteDir>..\$(PROJECTNAME).launchscreen\Assets\AppIcon.appiconset</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <ProjectRoot Platform="Android" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="Android64" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="iOSDevice32" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="iOSDevice64" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="iOSSimARM64" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="iOSSimulator" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="Linux64" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="OSX32" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="OSX64" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="OSXARM64" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="Win32" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="Win64" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="Win64x" Name="$(PROJECTNAME)"/>
+            </Deployment>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+    <Import Project="$(MSBuildProjectName).deployproj" Condition="Exists('$(MSBuildProjectName).deployproj')"/>
+</Project>

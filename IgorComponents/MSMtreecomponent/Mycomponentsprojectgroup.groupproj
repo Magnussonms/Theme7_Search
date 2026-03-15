@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{151C13D8-CBD9-4DE7-9F6F-08716F615332}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="MyNew.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Mytreetest.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\Igor2021VVT\ThemeCtrls_27_4\DemoUsage.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="MyNew">
+        <MSBuild Projects="MyNew.dproj"/>
+    </Target>
+    <Target Name="MyNew:Clean">
+        <MSBuild Projects="MyNew.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="MyNew:Make">
+        <MSBuild Projects="MyNew.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Mytreetest">
+        <MSBuild Projects="Mytreetest.dproj"/>
+    </Target>
+    <Target Name="Mytreetest:Clean">
+        <MSBuild Projects="Mytreetest.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Mytreetest:Make">
+        <MSBuild Projects="Mytreetest.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="DemoUsage">
+        <MSBuild Projects="..\Igor2021VVT\ThemeCtrls_27_4\DemoUsage.dproj"/>
+    </Target>
+    <Target Name="DemoUsage:Clean">
+        <MSBuild Projects="..\Igor2021VVT\ThemeCtrls_27_4\DemoUsage.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="DemoUsage:Make">
+        <MSBuild Projects="..\Igor2021VVT\ThemeCtrls_27_4\DemoUsage.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="MyNew;Mytreetest;DemoUsage"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="MyNew:Clean;Mytreetest:Clean;DemoUsage:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="MyNew:Make;Mytreetest:Make;DemoUsage:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

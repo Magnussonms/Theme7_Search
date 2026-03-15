@@ -1,0 +1,48 @@
+# Delphi / RAD Studio temporary and build artifacts
+*.dcu
+*.dcp
+*.bpl
+*.bpi
+*.hpp
+*.obj
+*.o
+*.tds
+*.map
+*.rsm
+*.drc
+*.~*
+*.local
+*.identcache
+
+# Executables and generated binaries
+*.exe
+*.dll
+*.ocx
+*.bak
+
+# Delphi package and deployment outputs
+*.deployproj
+
+# Backup files
+*.dsk
+*.ddp
+
+# IDE/workspace
+.vscode/
+.idea/
+*.code-workspace
+
+# Build/output directories
+Win32/
+Win64/
+Debug/
+Release/
+DCC_Output/
+__history/
+history/
+exe/
+
+# Logs and misc
+*.log
+Thumbs.db
+.DS_Store

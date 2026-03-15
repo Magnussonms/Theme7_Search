@@ -1,0 +1,48 @@
+﻿	<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+		<PropertyGroup>
+			<ProjectGuid>{3F0812E1-D217-4251-B135-5F0EBB1BB816}</ProjectGuid>
+		</PropertyGroup>
+		<ItemGroup>
+			<Projects Include="PathFieldDesigner.dproj">
+				<Dependencies/>
+			</Projects>
+			<Projects Include="..\..\..\My Dropbox\2012 Dephi Programming\Moving and Resizing Controls at Run Time\MoveSizeRunTime.dproj">
+				<Dependencies/>
+			</Projects>
+		</ItemGroup>
+		<ProjectExtensions>
+			<Borland.Personality>Default.Personality.12</Borland.Personality>
+			<Borland.ProjectType/>
+			<BorlandProject>
+				<Default.Personality/>
+			</BorlandProject>
+		</ProjectExtensions>
+		<Target Name="PathFieldDesigner">
+			<MSBuild Projects="PathFieldDesigner.dproj"/>
+		</Target>
+		<Target Name="PathFieldDesigner:Clean">
+			<MSBuild Projects="PathFieldDesigner.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="PathFieldDesigner:Make">
+			<MSBuild Projects="PathFieldDesigner.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="MoveSizeRunTime">
+			<MSBuild Projects="..\..\..\My Dropbox\2012 Dephi Programming\Moving and Resizing Controls at Run Time\MoveSizeRunTime.dproj"/>
+		</Target>
+		<Target Name="MoveSizeRunTime:Clean">
+			<MSBuild Projects="..\..\..\My Dropbox\2012 Dephi Programming\Moving and Resizing Controls at Run Time\MoveSizeRunTime.dproj" Targets="Clean"/>
+		</Target>
+		<Target Name="MoveSizeRunTime:Make">
+			<MSBuild Projects="..\..\..\My Dropbox\2012 Dephi Programming\Moving and Resizing Controls at Run Time\MoveSizeRunTime.dproj" Targets="Make"/>
+		</Target>
+		<Target Name="Build">
+			<CallTarget Targets="PathFieldDesigner;MoveSizeRunTime"/>
+		</Target>
+		<Target Name="Clean">
+			<CallTarget Targets="PathFieldDesigner:Clean;MoveSizeRunTime:Clean"/>
+		</Target>
+		<Target Name="Make">
+			<CallTarget Targets="PathFieldDesigner:Make;MoveSizeRunTime:Make"/>
+		</Target>
+		<Import Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')" Project="$(BDS)\Bin\CodeGear.Group.Targets"/>
+	</Project>

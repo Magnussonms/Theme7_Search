@@ -1,0 +1,7 @@
+0; 1; Tahoma, clFuchsia, 18, 0
+0; 2; Roboto Condensed, clBlue, 18, 1
+2; 3; Stencil, clBlue, 14, 1
+2; 5; Tahoma, clLime, 9, 0
+6; 6; Tahoma, $0000FF80, 9, 0
+8; 2; Tahoma, $000080FF, 9, 0
+10; 2; Tahoma, $00FF80FF, 9, 0

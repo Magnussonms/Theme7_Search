@@ -1,0 +1,54 @@
+A
+ x
+ y
+ sys
+B_E
+ b
+ e
+POST
+ stand
+ sit
+ kneel
+ lie
+ immobile
+LOCO
+ walk
+ crawl
+VOCAL
+ verb
+ voc
+ laugh
+ order
+HEAD
+ headtilt
+ mouth
+ headshake
+ nod
+ toungeout
+HANDS
+ reach
+ manipulate
+ pull
+ push
+ lay
+ automanipulate
+QREACH
+ pup
+ pdown
+LOOKS
+ lookat
+ view
+ glanceat
+FOCUS
+ viewer
+ pictcard
+ partner
+ nose
+DURA
+ short
+ long
+EXTENT
+ full
+OTHER
+ haveviewer
+DYAD

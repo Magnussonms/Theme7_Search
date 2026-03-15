@@ -1,0 +1,30 @@
+object fmemorycheck: Tfmemorycheck
+  Left = 0
+  Top = 0
+  Caption = 'fmemorycheck'
+  ClientHeight = 392
+  ClientWidth = 604
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -13
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  Position = poMainFormCenter
+  OnShow = FormShow
+  PixelsPerInch = 120
+  TextHeight = 16
+  object ListBox1: TListBox
+    Left = 0
+    Top = 0
+    Width = 604
+    Height = 392
+    Align = alClient
+    TabOrder = 0
+    ExplicitLeft = 40
+    ExplicitTop = 32
+    ExplicitWidth = 393
+    ExplicitHeight = 345
+  end
+end
